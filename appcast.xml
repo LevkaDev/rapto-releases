@@ -6,6 +6,29 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.5</title>
+            <description><![CDATA[
+        <h2>Improvements</h2>
+        <ul>
+          <li>Improved window moving between desktops from the Desktops Bar and by shortcut, with better reliability for Electron apps, custom title bars, and apps that start with a loading screen.</li>
+          <li>The Desktops Bar no longer blocks app menus or menu bar icons when space gets tight: Auto-Hide now shows a desktop badge in the menu bar and reveals the full bar below when you point at the empty menu bar space, and Automatic mode switches to Auto-Hide automatically whenever the bar would touch menus or status icons.</li>
+        </ul>
+        <h2>Fixes</h2>
+        <ul>
+          <li>Moving a window away from an Auto-tiling desktop via the Desktops Bar no longer rearranges or resizes windows on the destination desktop.</li>
+          <li>Slow-starting apps (such as Warp) are now placed into a Manual slot automatically once they finish launching, without needing to click them first.</li>
+          <li>Changing display resolution now automatically adjusts layouts and snapped windows on other desktops as soon as you switch to them, without needing to run Restore Layout manually.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Sun, 29 Nov 2026 01:53:49 +0100</pubDate>
+            <sparkle:version>93</sparkle:version>
+            <sparkle:shortVersionString>6.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.5/Rapto.dmg"
+                       sparkle:edSignature="bU2eyZgtYXfutT2vHXIvE/qHAiHJeBKYRD7t6kungD7lqjB1PA6iMbO8BJsQLbqkt5j38CxsFt9BL1/QgBW1AA==" length="11279091"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.4</title>
             <description><![CDATA[
         <h2>Fixes</h2>
