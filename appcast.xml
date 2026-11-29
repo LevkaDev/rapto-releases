@@ -6,6 +6,26 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.6</title>
+            <description><![CDATA[
+        <h2>Improvements</h2>
+        <ul>
+          <li>Moving windows between desktops is now faster and more reliable: Rapto remembers each app across restarts and updates, learns automatically as you move windows normally, and shows a brief hint if an unusual app needs one quick drag to learn.</li>
+        </ul>
+        <h2>Fixes</h2>
+        <ul>
+          <li>The active-window highlight now waits until newly opened apps settle into their slot, so it no longer lingers in the wrong place for slow-starting apps like Warp.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Sun, 29 Nov 2026 12:53:44 +0100</pubDate>
+            <sparkle:version>94</sparkle:version>
+            <sparkle:shortVersionString>6.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.6/Rapto.dmg"
+                       sparkle:edSignature="5iRQBmx0uSFHmhYkGpg/mPtuSTM99KdAFrPyaqYglF3fjkA0gFArojoYCtuO5UrURhoMV33kScPtctzEG1xrDg==" length="11324201"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.5</title>
             <description><![CDATA[
         <h2>Improvements</h2>
