@@ -6,6 +6,22 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.7</title>
+            <description><![CDATA[
+        <h2>Improvements</h2>
+        <ul>
+          <li>Further polish to desktop moves: faster response and a cleaner, smoother experience overall.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Wed, 02 Dec 2026 23:37:04 +0100</pubDate>
+            <sparkle:version>95</sparkle:version>
+            <sparkle:shortVersionString>6.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.7/Rapto.dmg"
+                       sparkle:edSignature="8AAD3YfzDaVgONqjf57srC5x8wZfqaKEg+hBJaUVoyKayjDE56EPcSEU5RpTNkgmaJ2Trt/T+WEg9njJS1aOAw==" length="11333501"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.6</title>
             <description><![CDATA[
         <h2>Improvements</h2>
