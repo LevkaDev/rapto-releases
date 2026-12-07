@@ -6,6 +6,28 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.8</title>
+            <description><![CDATA[
+        <h2>New</h2>
+        <ul>
+          <li>Choose between two visual styles in Settings → Appearance: <strong>macOS</strong> (default, native Liquid Glass across Settings, snap zones, and floating panels) and <strong>Neumorphic</strong> (Rapto's sculpted matte look across the whole app).</li>
+        </ul>
+        <h2>Improvements</h2>
+        <ul>
+          <li>Redesigned the floating group indicator across Small, Medium, and Large sizes with smoother switching and a new <strong>Vertical</strong> orientation in Settings → Behavior to keep the top corners of windows clear.</li>
+          <li>Drag to Snap, Move, and Swap previews now glide smoothly into place and keep the windows underneath crisp and readable, with clear color distinction between snapping, moving, and swapping.</li>
+          <li>Rapto now lets you know when macOS desktop settings interfere with your layouts — if macOS automatically rearranges your desktops, or on multiple displays when "Displays have separate Spaces" is turned off — with a quick link to System Settings and an option to dismiss.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Mon, 07 Dec 2026 20:58:27 +0100</pubDate>
+            <sparkle:version>96</sparkle:version>
+            <sparkle:shortVersionString>6.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.8/Rapto.dmg"
+                       sparkle:edSignature="VvLXse1fTjHyetrvwwEdbEtkqgc3fgCKdoVhN+XAhSKaYiDGF+udsgwmUPv43gX56ftnzP5sWjWTqwIlahl9BQ==" length="11640473"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.7</title>
             <description><![CDATA[
         <h2>Improvements</h2>
