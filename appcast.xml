@@ -6,6 +6,27 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.9</title>
+            <description><![CDATA[
+        <h2>New</h2>
+        <ul>
+          <li>Control Rapto from Terminal, scripts, AI coding agents, Apple Shortcuts, Stream Deck, and BetterTouchTool with the built-in `rapto` command and `rapto://` links: switch desktops, move any app to another desktop or numbered slot by name, swap slots, focus apps and windows, apply layouts, open workspaces, toggle pause/float/focus mode, and export or import your settings file.</li>
+          <li>Install or remove the `rapto` command in one click from Settings → General → Command Line Tool (Homebrew installs link it automatically).</li>
+        </ul>
+        <h2>Fixes</h2>
+        <ul>
+          <li>Right-clicking anywhere on the Desktops Bar now reliably opens Rapto's menu instead of being intercepted by menu bar manager apps.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Fri, 11 Dec 2026 00:42:08 +0100</pubDate>
+            <sparkle:version>97</sparkle:version>
+            <sparkle:shortVersionString>6.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.9/Rapto.dmg"
+                       sparkle:edSignature="IeOC2LZ3+dazueq/Jb2CiVugxWWfB+cTzc3vxpz4NwxzalvAb1bwPTYY9LZLyW5C7X+pgwaUamywLj6Dy8kiBg==" length="11914991"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.8</title>
             <description><![CDATA[
         <h2>New</h2>
