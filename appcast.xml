@@ -6,6 +6,33 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.10</title>
+            <description><![CDATA[
+        <h2>Fixes</h2>
+        <ul>
+          <li>With separate desktops on each display, the CLI and Workspaces now switch desktops on the intended display even when the pointer is on another screen.</li>
+          <li>Windows with animations enabled now land in the right place more reliably when you swap them, apply a layout, or switch desktops.</li>
+          <li>Auto Tiling rearranges the windows left behind when you move one to another display. It also keeps your window sizes when you quickly switch desktops and back.</li>
+          <li>After dragging a divider, you can keep resizing windows with keyboard shortcuts without getting stuck at the previous width.</li>
+          <li>The Desktops Bar now appears on your primary display when “Displays have separate Spaces” is turned off.</li>
+          <li>Floating windows stay on their own display and return to their slot even after a quick restore from the Dock.</li>
+          <li>Windows in a group keep their order when you switch desktops and come back.</li>
+          <li>If you pause Rapto while dragging a divider, neighboring windows no longer overlap when you resume.</li>
+          <li>Opening a Workspace stops if you switch desktops. Closing it leaves unrelated windows of the same app alone.</li>
+          <li>Saving a layout keeps your latest edits. If Rapto can’t save it, the editor stays open so you can try again.</li>
+          <li>Rapto checks imported settings before replacing your setup and restores the Manual layout you chose for each desktop.</li>
+          <li>The command-line tool now confirms desktop switches and moves between desktops before reporting success.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Sun, 13 Dec 2026 21:11:44 +0100</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>6.10</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.10/Rapto.dmg"
+                       sparkle:edSignature="Bhzm5OG0crqEIoHLbDb5KNEn4sp//O8y8dUpFQGlQY/D6dtgp5zfEnpxIP8Ysprryj4cHllhBt0UZzoSVlXZDw==" length="12577501"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.9</title>
             <description><![CDATA[
         <h2>New</h2>
