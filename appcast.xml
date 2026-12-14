@@ -6,6 +6,26 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.11</title>
+            <description><![CDATA[
+        <h2>New</h2>
+        <ul>
+          <li>You can now send a window to another desktop without switching to it. Rapto keeps the previous method as a fallback in case a future macOS update blocks direct moves.</li>
+        </ul>
+        <h2>Fixes</h2>
+        <ul>
+          <li>In Auto Tiling, windows in a group now keep their order when you restore one from the Dock.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Mon, 14 Dec 2026 14:41:17 +0100</pubDate>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>6.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.11/Rapto.dmg"
+                       sparkle:edSignature="HfQN/2+7uQ/jZM4atq29lwWWfsbpLQkwNu3zZ3BkVfVMSkTU92phxDj3Ib2H7zUcKjjrcLJqI118aemOxCJMDA==" length="12627092"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.10</title>
             <description><![CDATA[
         <h2>Fixes</h2>
