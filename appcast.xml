@@ -6,6 +6,40 @@
     <description>Most recent updates to Rapto</description>
     <language>en</language>
         <item>
+            <title>Version 6.12</title>
+            <description><![CDATA[
+        <h2>New</h2>
+        <ul>
+          <li>macOS 27.3 support. Rapto now works with the new window control permissions. Setup explains why full access is needed to switch desktops and arrange windows across all apps.</li>
+        </ul>
+        <h2>Improvements</h2>
+        <ul>
+          <li>On macOS 27.3, you can once again send a window to another desktop without switching to it. In some cases, such as when an app has multiple windows open, Rapto uses the previous method and you may briefly see the other desktop.</li>
+        </ul>
+        <h2>Fixes: Auto Tiling</h2>
+        <ul>
+          <li>Windows no longer briefly expand or swap sides when you exit full-screen video.</li>
+          <li>When an app quickly moves a window to another display and back, the window returns to its original slot.</li>
+        </ul>
+        <h2>Fixes: Manual and groups</h2>
+        <ul>
+          <li>When you choose a layout on an empty desktop, the first windows you open now go straight into their slots.</li>
+          <li>Closing a window or quitting an app now frees up any slots left empty and keeps the remaining windows in order.</li>
+        </ul>
+        <h2>Fixes: Desktops and workspaces</h2>
+        <ul>
+          <li>When you send a window to another desktop without following it, you can keep typing in the window on your other display.</li>
+        </ul>
+            ]]></description>
+            <pubDate>Wed, 16 Dec 2026 12:27:32 +0100</pubDate>
+            <sparkle:version>100</sparkle:version>
+            <sparkle:shortVersionString>6.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/LevkaDev/rapto-releases/releases/download/v6.12/Rapto.dmg"
+                       sparkle:edSignature="XwN/fnGdrDzqP9r9FAW34PPL7oRp8JIHSovN1Au65b9DLGlMeSNDHjHQnmL2TKJGesR/MAssUOOBqYYlVIt5Dw==" length="12853254"
+                       type="application/octet-stream" />
+        </item>
+        <item>
             <title>Version 6.11</title>
             <description><![CDATA[
         <h2>New</h2>
